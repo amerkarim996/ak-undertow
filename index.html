@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://ak-undertow.pages.dev/">
+<meta name="googlebot" content="noindex,follow">
+<meta name="theme-color" content="#0a0c14">
+<title>سحب خفيف — Eng. Amer Karim</title>
+<meta name="description" content="Undertow — a small atmospheric piece by Eng. Amer Karim.">
+<meta property="og:title" content="سحب خفيف — Eng. Amer Karim">
+<meta property="og:description" content="Undertow">
+<link rel="preload" href="fonts/Amiri-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="base.css">
+<style>
+:root{--ink:#0a0c14;--ink2:#181f30;--paper:#edf2ff;--accent:#bcd4ff;--dim:#8e9bb5;--gx:54%;--gy:30%}
+body::after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opacity:0.5;
+  background-image:url(assets/bg.webp);background-size:cover;background-position:center;
+  mix-blend-mode:screen;filter:saturate(.95)}
+.title{animation:rise 1.9s cubic-bezier(.2,.7,.2,1) backwards}
+.sub{animation:rise 2.4s .35s cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes rise{from{opacity:0;transform:translate3d(0,22px,0)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body data-layout="a" data-len="8">
+<canvas id="c"></canvas>
+<div id="grain"></div>
+<div id="vig"></div>
+<div id="stage">
+  <div class="mark">19 / 30</div>
+  <header class="head">
+    <h1 class="title" data-in="0" data-out="0.14">سحب خفيف</h1>
+    <p class="sub" data-in="0" data-out="0.14">Undertow</p>
+  </header>
+  <div class="lines">
+    <p class="line" data-in="0.060" data-out="0.254" data-shift="22">في الأول كان بينزل.</p>
+    <p class="line" data-in="0.204" data-out="0.398" data-shift="22">بعدين بقى يطلع.</p>
+    <p class="line" data-in="0.348" data-out="0.542" data-shift="22">نفس الحاجة، بس الاتجاه اتغيّر.</p>
+    <p class="line" data-in="0.492" data-out="0.686" data-shift="22">مرّر لتحت، وشوفه بيرجع لفوق.</p>
+    <p class="line dim" data-in="0.636" data-shift="22">مش كل حاجة بتنزل عشان تفضل تحت.</p>
+  </div>
+  <div class="foot">بشمهندس <span>عامر كريم</span></div>
+  <div class="hint"><i></i><span>مرّر</span></div>
+</div>
+<div id="bar"></div>
+<button id="snd" aria-label="الصوت" title="الصوت"><i></i></button>
+<script src="engine.js"></script>
+<script src="scene.js"></script>
+</body></html>
